@@ -109,4 +109,4 @@ y agregar `lib/antlr-runtime-4.9.3.jar` como dependencia.
 - **Direcciones de memoria:** `print({})` muestra `table: 0x...` con un valor que, igual que en
   Lua, no es fijo.
 - **Pila:** el intérprete corre en un hilo con pila grande para soportar recursión profunda;
-  un desborde se reporta como el error de Lua `stack overflow`.
+  un desborde se reporta como el error de Lua `stack overflow`..
